@@ -83,13 +83,4 @@ Expected performance: 85-92% accuracy (Fruits), 80-90% accuracy (Tires)
 
 ---
 
-## Future Work
-
-- Transfer learning (ResNet, EfficientNet)
-- Model optimization (quantization)
-- REST API deployment
-
----
-
-**Status**: Ready for Portfolio
 
