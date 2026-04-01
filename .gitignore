@@ -1,0 +1,76 @@
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+*.ipynb_checkpoints
+.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+
+# Data (Kaggle datasets - regenerable)
+data/
+*.zip
+*.tar.gz
+
+# Results (regenerable)
+results/
+models/
+*.pkl
+*.pth
+*.pt
+checkpoints/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Project specific
+.kaggle/
+kaggle.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
